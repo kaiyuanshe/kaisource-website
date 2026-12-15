@@ -220,6 +220,13 @@ export const mainNavItems: MenuItem[] = [
         href: 'https://60qa.kaiyuanshe.cn/',
         descriptionKey: 'navigation.open_source_ecosystem_60qa_description',
         target: '_blank'
+      },
+      {
+        key: 'chinese-oss-landscape',
+        labelKey: 'navigation.chinese_oss_landscape',
+        href: 'https://ossmap.kaiyuanshe.cn/',
+        descriptionKey: 'navigation.chinese_oss_landscape_description',
+        target: '_blank'
       }
     ]
   },
